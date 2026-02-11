@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>欢迎来到留言墙</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* 启动动画 */
+  .splash {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: #333;
+    animation: splash 1.2s forwards 1s;
+    z-index: 999;
+  }
+
+  @keyframes splash {
+    to {
+      opacity: 0;
+      visibility: hidden;
+    }
+  }
+
+  /* 主页面 */
+  body {
+    font-family: "Microsoft YaHei", sans-serif;
+    background: url("bg.jpg") no-repeat center top;
+    background-size: cover;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(0,0,0,0.5);
+  }
+
+  .container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 24px;
+    margin-bottom: 50px;
+    text-align: center;
+    line-height: 1.6;
+  }
+
+  .btn {
+    padding: 14px 40px;
+    background: #ffffffcc;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .btn:hover {
+    background: #fff;
+  }
+</style>
+</head>
+
+<body>
+  <!-- 启动动画 -->
+  <div class="splash">欢迎来到留言小站 ✨</div>
+
+  <!-- 主界面 -->
+  <div class="container">
+    <div class="title">
+      你今天经历了什么，<br>想和大家分享吗？
+    </div>
+    <button class="btn" onclick="go()">sure</button>
+  </div>
+
+  <script>
+    function go() {
+      location.href = "message.html";
+    }
+  </script>
+</body>
+</html>
